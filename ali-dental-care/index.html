@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali Dental Care</title>
+<meta name="description" content="Ali Dental Care, Al-Barkat Plaza, Punjab Market, G-13/4, Islamabad. Family dental care in Islamabad: check-ups, cleaning, fillings, root canals, braces, implants and whitening. Book on WhatsApp.">
+<!--
+  TO EDIT: clinic name "Ali Dental Care", phone "+92 314 9812736" / "923149812736", address "Al-Barkat Plaza, Punjab Market, G-13/4, Islamabad".
+  HERO PHOTO: put a photo of the clinic named clinic.jpg in the same folder as this file.
+  It appears behind the top section automatically, with a dark overlay so the text stays readable.
+  OTHER PHOTOS: each dashed box (class "slot") is a photo space. Replace the whole <div class="slot ..."> ... </div>
+  with <img class="photo" src="your-photo.jpg" alt="describe the photo">.
+  Timings: edit the top bar, timings table AND the HOURS / SLOTS lists in the script.
+  Only add real ratings, reviews, results and doctor details given by the clinic.
+  Remove the "Sample design" strip before going live.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=DM+Serif+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+/* VOICE premium, trustworthy Islamabad clinic: confident, calm, modern
+   IDEA the clinic's own glass front at night: dark teal facade, lit booking desk, clear hours
+   PICTURE dark teal hero (clinic photo behind when supplied) with a white booking card, then an interactive before/after smile
+   COLOUR deep navy-teal #062c37, teal #0e8f8c, mint #7fe0cf accents, white and pale #f3f8f8 sections
+   TYPE Montserrat 800 headings, DM Serif Display italic for the accent words, Inter text
+   LAYOUT laptop: hero copy left, booking card right, stats card overlapping the hero foot; phone: stacked, sticky booking bar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07151a);--ink:light-dark(#0b2a3a,#e4f1f1);--muted:light-dark(#536673,#9fb6b9);--teal:light-dark(#0e8f8c,#2bb8b3);--tdark:#0a6f6d;--deep:#062c37;--mint:#7fe0cf;--pale:light-dark(#f6f5f1,#0b1f24);--line:light-dark(#e2ecec,#1b3439);--card:light-dark(#ffffff,#0c1d22);--wa:#1faa59;--star:#f5b301}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;font-weight:600;line-height:1.2;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,2.8vw,34px)}h3{font-size:17px;font-weight:600;letter-spacing:-.01em}
+em.s{font-family:"DM Serif Display",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--teal)}
+a{color:inherit}
+.band{padding:clamp(56px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.kick{display:inline-flex;align-items:center;gap:10px;color:var(--teal);font:600 13px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.kick::before{content:"";width:22px;height:2px;background:currentColor}
+.lead{color:var(--muted);font-size:16px;max-width:62ch;margin:14px 0 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:40px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 15px Montserrat,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s,color .15s,transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.pri{background:var(--teal);color:#fff}.pri:hover{background:var(--tdark)}
+.wa{background:var(--wa);color:#fff}.wa:hover{background:#178a47}
+.out{border-color:var(--line);color:var(--ink);background:var(--card)}.out:hover{border-color:var(--teal);color:var(--teal)}
+.slot{border:2px dashed light-dark(#c9e2df,#24464a);background:var(--pale);border-radius:20px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:14px;padding:16px}
+.slot svg{width:34px;height:34px;color:var(--teal);display:block;margin:0 auto 8px}
+.photo{width:100%;height:100%;object-fit:cover;border-radius:20px;display:block}
+a:focus-visible,.btn:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="t" d="M7 6.5C7 3.6 10.6 3 12 4.6 13.4 3 17 3.6 17 6.5c.2 3.4-.7 5.6-1.2 8.4-.4 2.3-.9 4.6-2 4.6-1.2 0-1.1-3-1.8-4.4-.7 1.4-.6 4.4-1.8 4.4-1.1 0-1.6-2.3-2-4.6C7.7 12.1 6.8 9.9 7 6.5z"/>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></symbol>
+    <symbol id="i-ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></symbol>
+    <symbol id="i-arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </defs>
+</svg>
+
+<style>
+.note{background:var(--pale);color:var(--muted);font-size:13px;text-align:center;padding:7px 16px}
+.top{background:var(--deep);color:#cfe5e4;font-size:14px}
+.top .in{max-width:1240px;margin:0 auto;padding:9px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px}
+.top .g{display:flex;flex-wrap:wrap;gap:4px 28px}
+.top span,.top a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.top svg{width:16px;height:16px;color:var(--mint)}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--teal),var(--deep));display:grid;place-items:center;flex:none}
+.mark svg{width:25px;height:25px}
+.logo b{display:block;font:700 17px Montserrat,sans-serif;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.logo small{display:block;font-size:13px;color:var(--muted);line-height:1.25}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;height:44px;overflow:hidden;margin-left:auto;flex:1 1 0}
+.logo{flex:none}
+nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--muted);padding:10px 11px;border-radius:999px;white-space:nowrap}
+nav a:hover{color:var(--teal)}
+.hb{display:flex;gap:8px}
+.hb .btn{min-height:46px;padding:0 20px}
+.hb .owa{border-color:var(--line);color:var(--wa);background:var(--card)}.hb .owa:hover{border-color:var(--wa)}
+@media(max-width:1140px){nav a:nth-child(n+6){display:none}}
+@media(max-width:980px){nav{display:none}.hb{margin-left:auto}}
+@media(max-width:700px){.hb{display:none}.bar{justify-content:center}.top .g span:not(:first-child){display:none}.top .in{justify-content:center}}
+@media(max-width:400px){.logo small{display:none}}
+</style>
+<div class="note">Sample design prepared for Ali Dental Care. Photos, timings, treatments, ratings and doctor details will be replaced with the clinic's own.</div>
+<div class="top"><div class="in">
+  <div class="g"><span><svg><use href="#i-clock"/></svg>Mon–Sat: 10 am – 2 pm, 5 – 9 pm</span><span><svg><use href="#i-pin"/></svg>G-13/4, Islamabad</span></div>
+  <a href="tel:+923149812736"><svg><use href="#i-ph"/></svg>+92 314 9812736</a>
+</div></div>
+<header>
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Ali Dental Care home">
+      <span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t" fill="#fff"/></svg></span>
+      <span><b>Ali Dental Care</b><small>Dental clinic, G-13/4</small></span>
+    </a>
+    <nav aria-label="Main"><a href="#services">Treatments</a><a href="#results">Results</a><a href="#doctor">Dentist</a><a href="#reviews">Reviews</a><a href="#visit">Your visit</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+    <div class="hb">
+      <a class="btn owa" href="https://wa.me/923149812736"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      <a class="btn pri" href="#book">Book appointment</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;background:radial-gradient(900px 500px at 85% 10%,rgba(127,224,207,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(14,143,140,.35),transparent 60%),linear-gradient(135deg,#062c37 0%,#08404a 55%,#0a5257 100%);color:#fff;overflow:hidden;padding-bottom:clamp(110px,12vw,150px)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35;mix-blend-mode:luminosity}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,44,55,.92) 0%,rgba(6,44,55,.7) 55%,rgba(6,44,55,.35) 100%);pointer-events:none}
+.ghost{position:absolute;right:-80px;top:40px;width:560px;height:560px;opacity:.07;pointer-events:none}
+.hero .g2{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px 64px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:22px}
+.dot{width:9px;height:9px;border-radius:50%;background:#94a9ab;flex:none}
+.dot.on{background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.25)}
+.hero h1{font-size:clamp(30px,4vw,46px);color:#fff}
+.hero h1 em.s{color:var(--mint)}
+.hero .lead{color:#c9dfe0;font-size:17px;max-width:56ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .lt{background:#fff;color:var(--deep)}.hero .lt:hover{background:#e6f6f4}
+.hero .gh{border-color:rgba(255,255,255,.35);color:#fff}.hero .gh:hover{border-color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);border-radius:999px;padding:6px 14px;font-size:14px;color:#dcecec}
+.bc{background:#fff;color:#0b2a3a;border-radius:24px;padding:26px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
+.bc h3{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#0e8f8c;margin-bottom:14px}
+.bi{display:flex;gap:14px;align-items:flex-start;background:#f3f8f8;border:1px solid #e2ecec;border-radius:16px;padding:14px 16px;margin-bottom:10px}
+.bi i{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center;color:#0e8f8c;flex:none;border:1px solid #e2ecec}
+.bi i svg{width:20px;height:20px}
+.bi b{display:block;font:600 15px Montserrat,sans-serif;color:#0b2a3a}
+.bi small{display:block;color:#536673;font-size:14px;line-height:1.45}
+.bc .btn{width:100%;margin-top:6px}
+.bc .pri{background:#0e8f8c}.bc .pri:hover{background:#0a6f6d}
+@media(max-width:960px){.hero .g2{grid-template-columns:minmax(0,1fr)}.ghost{display:none}}
+@media(max-width:480px){.ctas .btn{flex:1}.bc{padding:20px}.pn{display:none}}
+</style>
+<section class="hero band" id="top">
+  <img class="hero-img" id="heroImg" src="clinic.jpg" alt="">
+  <svg class="ghost" viewBox="0 0 24 24" aria-hidden="true"><use href="#t" fill="none" stroke="#fff" stroke-width=".35"/></svg>
+  <div class="wrap g2">
+    <div>
+      <span class="live"><span class="dot" id="dot"></span><span id="stTxt">Open 6 days a week</span></span>
+      <h1>Your family's dentist in <span style="white-space:nowrap">G-13/4,</span> <em class="s">Islamabad</em></h1>
+      <p class="lead">Check-ups, fillings, root canals, braces, implants and whitening at Ali Dental Care, with morning and evening appointments and easy booking on WhatsApp.</p>
+      <div class="ctas">
+        <a class="btn lt" href="tel:+923149812736"><svg><use href="#i-ph"/></svg>Call<span class="pn"> +92 314 9812736</span></a>
+        <a class="btn wa" href="https://wa.me/923149812736"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      </div>
+      <div class="chips"><span>Children and adults</span><span>Evening slots until 9 pm</span><span>Clear costs before treatment</span></div>
+    </div>
+    <div class="bc">
+      <h3>Visit the clinic</h3>
+      <div class="bi"><i><svg><use href="#i-pin"/></svg></i><div><b>Ali Dental Care</b><small>Al-Barkat Plaza, Punjab Market, G-13/4, Islamabad</small></div></div>
+      <div class="bi"><i><svg><use href="#i-clock"/></svg></i><div><b id="todayLbl">Today</b><small id="todayHrs">10:00 am – 2:00 pm, 5:00 – 9:00 pm</small></div></div>
+      <a class="btn pri" href="#book"><svg><use href="#i-cal"/></svg>Book an appointment</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.stats{position:relative;z-index:2;margin:calc(-1 * clamp(70px,8vw,96px)) auto 0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 60px -36px rgba(6,44,55,.45)}
+.stats>div{padding:24px 26px}
+.stats>div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font:600 clamp(22px,2.4vw,28px)/1.15 Montserrat,sans-serif;color:var(--ink);letter-spacing:-.02em}
+.stats b span{color:var(--teal)}
+.stats small{display:block;color:var(--muted);font-size:14px;margin-top:6px;line-height:1.45}
+.stats .todo b{color:var(--muted);font-size:17px;padding-top:6px}
+.sw{padding:0 max(5vw,16px)}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div:nth-child(3){border-left:0}.stats>div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:420px){.stats>div{padding:18px 16px}}
+</style>
+<div class="sw">
+  <div class="stats">
+    <div class="todo"><b>Google rating</b><small>The clinic's rating will be shown here</small></div>
+    <div><b>6<span> days</span></b><small>Days a week, Monday to Saturday</small></div>
+    <div><b>9<span> pm</span></b><small>Evening appointments for working families</small></div>
+    <div><b>All<span> ages</span></b><small>From children's first visits to implants</small></div>
+  </div>
+</div>
+
+<style>
+.short{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:24px;padding:clamp(24px,4vw,44px)}
+.facts{display:grid;gap:10px}
+.facts div{background:var(--pale);border-radius:14px;padding:14px 18px}
+.facts small{display:block;font:600 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.facts b{display:block;font:600 15px Montserrat,sans-serif;margin-top:4px}
+@media(max-width:860px){.short{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:clamp(56px,6vw,80px)">
+  <div class="wrap short">
+    <div>
+      <span class="kick">In short</span>
+      <h2>Gentle, honest dental care close to home</h2>
+      <p class="lead">Ali Dental Care looks after families in G-13/4 and nearby sectors. Every visit starts with a proper examination, your options and costs are explained before treatment begins, and you can book or ask questions on WhatsApp any time.</p>
+    </div>
+    <div class="facts">
+      <div><small>Location</small><b>Al-Barkat Plaza, Punjab Market, G-13/4, Islamabad</b></div>
+      <div><small>Timings</small><b>Mon–Sat, 10 am – 2 pm and 5 – 9 pm</b></div>
+      <div><small>Lead dentist</small><b>Doctor's name and qualifications to be added</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svcs{background:var(--pale)}
+.grid3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 24px 44px -28px rgba(6,44,55,.45)}
+.sv{height:150px;display:grid;place-items:center;position:relative;overflow:hidden}
+.sv::before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.12);right:-40px;top:-60px}
+.sv svg{width:64px;height:64px;color:#fff;position:relative}
+.svb{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.svb p{margin:8px 0 16px;color:var(--muted);font-size:15px;line-height:1.55;flex:1}
+.svb a{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font:600 14px Montserrat,sans-serif;text-decoration:none;border-bottom:2px solid var(--teal);align-self:flex-start;padding-bottom:2px}
+.svb a svg{width:16px;height:16px;color:var(--teal)}
+@media(max-width:1040px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid3{grid-template-columns:minmax(0,1fr)}.sv{height:120px}}
+</style>
+<section class="band svcs" id="services">
+  <div class="wrap">
+    <div class="head"><div><span class="kick">Treatments</span><h2>Dental treatments, <em class="s">tailored to your smile</em></h2><p class="lead">From routine check-ups to implants and braces, every treatment begins with an examination and a clear plan.</p></div><a class="btn out" href="#book">Ask about a treatment</a></div>
+    <div class="grid3" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.ba{background:#071f26;color:#fff}
+.ba .g2{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.ba h2{color:#fff}
+.ba h2 em.s{color:var(--mint)}
+.ba .lead{color:#b9d2d3}
+.ba .kick{color:var(--mint)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.tags span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 14px;font-size:14px;color:#cfe3e3}
+.ba .lt{background:var(--mint);color:#062c37}.ba .lt:hover{background:#a6ecdf}
+.cmp{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:16/10;background:#3a1f22;user-select:none;touch-action:none}
+.cmp svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cmp .af{clip-path:inset(0 0 0 50%)}
+.cmp .ln{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.cmp .hd{position:absolute;top:50%;left:50%;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.92);transform:translate(-50%,-50%);display:grid;place-items:center;color:#062c37;font:600 16px Montserrat,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,.3);pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.lab{position:absolute;top:16px;font:600 12px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.45);color:#fff;padding:5px 12px;border-radius:999px;pointer-events:none}
+.ill{display:block;text-align:center;color:#87a5a7;font-size:13px;margin-top:10px}
+@media(max-width:900px){.ba .g2{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section class="band ba" id="results">
+  <div class="wrap g2">
+    <div>
+      <span class="kick">Explore the possibilities</span>
+      <h2>Your smile, <em class="s">a brighter chapter.</em></h2>
+      <p class="lead">Whitening, fillings and cosmetic care planned around your goals. Drag the handle to compare before and after.</p>
+      <div class="tags"><span>Whitening</span><span>Cosmetic fillings</span><span>Braces</span><span>Crowns</span></div>
+      <a class="btn lt" href="#book">Talk about your smile <svg><use href="#i-arr"/></svg></a>
+    </div>
+    <div>
+      <div class="cmp" id="cmp">
+        <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#smile" fill="url(#tb)"/></svg>
+        <svg class="af" id="af" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#smile" fill="url(#tw)"/></svg>
+        <span class="lab" style="left:16px">Before</span><span class="lab" style="right:16px">After</span>
+        <span class="ln" id="ln"></span><span class="hd" id="hd">‹ ›</span>
+        <input type="range" id="rng" min="0" max="100" value="50" aria-label="Compare before and after">
+      </div>
+      <span class="ill">Illustration only. The clinic's real case photos will be added here.</span>
+    </div>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="skin" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#d79a7a"/><stop offset="1" stop-color="#9c5f48"/></radialGradient>
+      <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8cf8e"/><stop offset="1" stop-color="#c9a865"/></linearGradient>
+      <linearGradient id="tw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6eef0"/></linearGradient>
+      <clipPath id="mouthClip"><path d="M150 230Q400 175 650 230Q400 410 150 230Z"/></clipPath>
+      <linearGradient id="lipU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9505c"/><stop offset="1" stop-color="#9c3b48"/></linearGradient>
+      <linearGradient id="lipL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a94452"/><stop offset="1" stop-color="#c9606d"/></linearGradient>
+      <g id="smile">
+        <rect width="800" height="500" fill="url(#skin)"/>
+        <path d="M150 230Q400 175 650 230Q400 410 150 230Z" fill="#2a0a10"/>
+        <g clip-path="url(#mouthClip)">
+          <path d="M140 225Q400 170 660 225L660 238Q400 186 140 238Z" fill="#e07d8b"/>
+          <g><path d="M406.3 303.4H441.7Q446.0 303.4 446.0 307.6V309.4Q446.0 316.2 440.0 316.2H408.0Q402.0 316.2 402.0 309.4V307.6Q402.0 303.4 406.3 303.4Z"/><path d="M453.8 298.5H488.2Q492.0 298.5 492.0 302.3V303.8Q492.0 309.9 486.6 309.9H455.4Q450.0 309.9 450.0 303.8V302.3Q450.0 298.5 453.8 298.5Z"/><path d="M499.0 289.2H533.0Q536.0 289.2 536.0 292.2V293.4Q536.0 298.2 531.8 298.2H500.2Q496.0 298.2 496.0 293.4V292.2Q496.0 289.2 499.0 289.2Z"/><path d="M358.3 303.4H393.7Q398.0 303.4 398.0 307.6V309.4Q398.0 316.2 392.0 316.2H360.0Q354.0 316.2 354.0 309.4V307.6Q354.0 303.4 358.3 303.4Z"/><path d="M311.8 298.5H346.2Q350.0 298.5 350.0 302.3V303.8Q350.0 309.9 344.6 309.9H313.4Q308.0 309.9 308.0 303.8V302.3Q308.0 298.5 311.8 298.5Z"/><path d="M267.0 289.2H301.0Q304.0 289.2 304.0 292.2V293.4Q304.0 298.2 299.8 298.2H268.2Q264.0 298.2 264.0 293.4V292.2Q264.0 289.2 267.0 289.2Z"/></g>
+          <g><path d="M412.0 206.1H460.0Q470.0 206.1 470.0 216.1V298.6Q470.0 314.6 456.0 314.6H416.0Q402.0 314.6 402.0 298.6V216.1Q402.0 206.1 412.0 206.1Z"/><path d="M484.0 210.3H522.0Q532.0 210.3 532.0 220.3V288.3Q532.0 304.3 518.0 304.3H488.0Q474.0 304.3 474.0 288.3V220.3Q474.0 210.3 484.0 210.3Z"/><path d="M546.0 217.3H578.0Q588.0 217.3 588.0 227.3V271.1Q588.0 287.1 574.0 287.1H550.0Q536.0 287.1 536.0 271.1V227.3Q536.0 217.3 546.0 217.3Z"/><path d="M602.0 226.3H628.0Q638.0 226.3 638.0 236.3V249.2Q638.0 265.2 624.0 265.2H606.0Q592.0 265.2 592.0 249.2V236.3Q592.0 226.3 602.0 226.3Z"/><path d="M340.0 206.1H388.0Q398.0 206.1 398.0 216.1V298.6Q398.0 314.6 384.0 314.6H344.0Q330.0 314.6 330.0 298.6V216.1Q330.0 206.1 340.0 206.1Z"/><path d="M278.0 210.3H316.0Q326.0 210.3 326.0 220.3V288.3Q326.0 304.3 312.0 304.3H282.0Q268.0 304.3 268.0 288.3V220.3Q268.0 210.3 278.0 210.3Z"/><path d="M222.0 217.3H254.0Q264.0 217.3 264.0 227.3V271.1Q264.0 287.1 250.0 287.1H226.0Q212.0 287.1 212.0 271.1V227.3Q212.0 217.3 222.0 217.3Z"/><path d="M172.0 226.3H198.0Q208.0 226.3 208.0 236.3V249.2Q208.0 265.2 194.0 265.2H176.0Q162.0 265.2 162.0 249.2V236.3Q162.0 226.3 172.0 226.3Z"/></g>
+          <g fill="#fff" opacity=".35"><rect x="415.6" y="213.1" width="10.2" height="48.8" rx="5.1"/><rect x="485.6" y="217.3" width="8.7" height="42.3" rx="4.3"/><rect x="546.4" y="224.3" width="7.8" height="31.4" rx="3.9"/><rect x="601.2" y="233.3" width="6.9" height="17.5" rx="3.4"/><rect x="343.6" y="213.1" width="10.2" height="48.8" rx="5.1"/><rect x="279.6" y="217.3" width="8.7" height="42.3" rx="4.3"/><rect x="222.4" y="224.3" width="7.8" height="31.4" rx="3.9"/><rect x="171.2" y="233.3" width="6.9" height="17.5" rx="3.4"/></g>
+          <path d="M150 300Q400 330 650 300V420H150Z" fill="#000" opacity=".12"/>
+        </g>
+        <path d="M118 228C240 150 330 156 400 172C470 156 560 150 682 228L650 230Q400 175 150 230Z" fill="url(#lipU)"/>
+        <path d="M150 230Q400 410 650 230L682 228C610 340 500 432 400 434C300 432 190 340 118 228Z" fill="url(#lipL)"/>
+        <path d="M300 372Q400 392 500 372" stroke="#fff" stroke-opacity=".25" stroke-width="6" stroke-linecap="round" fill="none"/>
+      </g>
+    </defs>
+  </svg>
+</section>
+
+<style>
+.dcard{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:48px;align-items:center}
+.dcard .slot{aspect-ratio:4/5;max-height:440px}
+.cred{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.cred li{background:var(--pale);border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px}
+@media(max-width:800px){.dcard{grid-template-columns:minmax(0,1fr);gap:28px}.dcard .slot{aspect-ratio:16/11}}
+</style>
+<section class="band" id="doctor">
+  <div class="wrap dcard">
+    <div class="slot"><div><svg><use href="#i-cam"/></svg>Doctor's photo</div></div>
+    <div>
+      <span class="kick">Meet the dentist</span>
+      <h2>Care from a dentist who <em class="s">listens</em></h2>
+      <p class="lead">The doctor's name, qualifications and a short welcome go here: their training, the treatments they focus on, and how they help nervous patients and children feel at ease.</p>
+      <ul class="cred"><li>Qualifications, e.g. BDS</li><li>PMDC registration no.</li><li>Years of experience</li></ul>
+      <div class="ctas"><a class="btn pri" href="#book">Book with the doctor</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.revs{background:var(--pale)}
+.rgrid{display:grid;grid-template-columns:minmax(0,.9fr) repeat(2,minmax(0,1fr));gap:20px}
+.gcard{background:linear-gradient(160deg,#0a5257,#062c37);color:#fff;border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.stars{display:flex;gap:3px;color:var(--star)}
+.stars svg{width:20px;height:20px}
+.gcard b{font:600 26px Montserrat,sans-serif;letter-spacing:-.02em;line-height:1}
+.gcard p{margin:0;color:#c9dfe0;font-size:15px}
+.gcard .btn{margin-top:auto;background:#fff;color:#062c37;align-self:flex-start}
+.rslot{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.rslot .stars{color:light-dark(#e3eaea,#24393d)}
+.lnr{height:11px;border-radius:6px;background:var(--pale)}
+.rslot small{color:var(--muted);margin-top:auto;padding-top:8px}
+@media(max-width:900px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band revs" id="reviews">
+  <div class="wrap">
+    <div class="head"><div><span class="kick">Reviews</span><h2>What patients say</h2><p class="lead">The clinic's real Google reviews will appear here.</p></div></div>
+    <div class="rgrid">
+      <div class="gcard">
+        <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <b>Google reviews</b>
+        <p>Rating and number of reviews to be added from the clinic's Google listing.</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ali+Dental+Care+G-13%2F4+Islamabad">See on Google</a>
+      </div>
+      <div class="rslot"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><div class="lnr"></div><div class="lnr" style="width:88%"></div><div class="lnr" style="width:62%"></div><small>Patient review 1, from Google</small></div>
+      <div class="rslot"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><div class="lnr"></div><div class="lnr" style="width:92%"></div><div class="lnr" style="width:50%"></div><small>Patient review 2, from Google</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--card);position:relative}
+.num{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--pale);color:var(--teal);font:600 16px Montserrat,sans-serif;margin-bottom:16px}
+.step p{margin:8px 0 0;color:var(--muted);font-size:15px}
+.clinic{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:20px;height:clamp(320px,38vw,460px);margin-top:clamp(56px,7vw,88px)}
+.clinic .slot{height:100%}
+.clinic .slot:first-child{grid-row:span 2}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.clinic{grid-template-columns:minmax(0,1fr);grid-template-rows:none;height:auto}.clinic .slot{aspect-ratio:16/10}.clinic .slot:first-child{grid-row:auto}}
+</style>
+<section class="band" id="visit">
+  <div class="wrap">
+    <div class="head"><div><span class="kick">What to expect</span><h2>Your visit, <em class="s">step by step</em></h2></div></div>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Book</h3><p>Choose a day and time below, or call or WhatsApp the clinic.</p></div>
+      <div class="step"><span class="num">2</span><h3>Examination</h3><p>The dentist checks your teeth and listens to your concerns.</p></div>
+      <div class="step"><span class="num">3</span><h3>Your plan</h3><p>Options and costs are explained before anything starts.</p></div>
+      <div class="step"><span class="num">4</span><h3>Treatment and follow-up</h3><p>Comfortable care, aftercare advice and a reminder for your next check-up.</p></div>
+    </div>
+    <div class="clinic">
+      <div class="slot"><div><svg><use href="#i-cam"/></svg>Treatment room photo</div></div>
+      <div class="slot"><div><svg><use href="#i-cam"/></svg>Reception photo</div></div>
+      <div class="slot"><div><svg><use href="#i-cam"/></svg>Waiting area photo</div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bk{background:linear-gradient(135deg,#062c37,#0a5257);color:#fff}
+.bk .g2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.bk h2{color:#fff}.bk h2 em.s{color:var(--mint)}
+.bk .lead{color:#c3dadb}.bk .kick{color:var(--mint)}
+.how{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
+.how li{display:flex;gap:14px}
+.how i{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:var(--mint);flex:none}
+.how i svg{width:20px;height:20px}
+.how b{display:block;font:600 16px Montserrat,sans-serif}
+.how span{color:#b9d2d3;font-size:15px}
+form{background:var(--card);color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,32px);display:grid;gap:18px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.fl{font:600 13px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.days button,.times button{font:inherit;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;cursor:pointer;min-height:44px;transition:border-color .15s,background .15s}
+.days button{padding:10px 4px;display:grid;line-height:1.25}
+.days button b{font:600 18px Montserrat,sans-serif}
+.days button small{font-size:12px;color:var(--muted)}
+.times{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.times button{font-size:14px;font-weight:600}
+.days button:hover,.times button:hover{border-color:var(--teal)}
+.days button[aria-pressed=true],.times button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.days button[aria-pressed=true] small{color:#d9f3f1}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,select{font:16px Inter,sans-serif;min-height:50px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus{border-color:var(--teal)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;color:var(--muted)}
+.chk input{width:20px;height:20px;min-height:0;margin:2px 0 0;accent-color:var(--teal);flex:none}
+#err{color:#dc2626;font-size:14px;font-weight:600;min-height:1.3em;margin:-6px 0 0}
+form .wa{width:100%}
+@media(max-width:900px){.bk .g2{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(max-width:520px){.days{grid-template-columns:repeat(3,minmax(0,1fr))}.times{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bk" id="book">
+  <div class="wrap g2">
+    <div>
+      <span class="kick">Appointments</span>
+      <h2>See when we're open, <em class="s">book in seconds</em></h2>
+      <p class="lead">Pick a day and a time, then send your request on WhatsApp. The clinic confirms your slot by reply.</p>
+      <ul class="how">
+        <li><i><svg><use href="#i-cal"/></svg></i><div><b>Pick a day</b><span>Monday to Saturday. Sunday closed.</span></div></li>
+        <li><i><svg><use href="#i-clock"/></svg></i><div><b>Choose a time</b><span>Morning 10 am – 2 pm, evening 5 – 9 pm.</span></div></li>
+        <li><i><svg><use href="#i-wa"/></svg></i><div><b>Confirm on WhatsApp</b><span>Your request opens ready to send.</span></div></li>
+      </ul>
+    </div>
+    <form id="bf" novalidate>
+      <div><p class="fl">1. Pick a day</p><div class="days" id="days"></div></div>
+      <div><p class="fl">2. Choose a time</p><div class="times" id="times"></div></div>
+      <div class="row">
+        <label for="fName">Full name<input id="fName" autocomplete="name" placeholder="e.g. Ahmed Ali"></label>
+        <label for="fSvc">Treatment<select id="fSvc"></select></label>
+      </div>
+      <label class="chk" for="fOk"><input type="checkbox" id="fOk"><span>I agree to be contacted by the clinic about my appointment.</span></label>
+      <p id="err" role="status"></p>
+      <a class="btn wa" id="waBtn" href="https://wa.me/923149812736"><svg><use href="#i-wa"/></svg>Book on WhatsApp</a>
+    </form>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,34px)}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+td{padding:11px 10px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+tr.today td{background:var(--pale);font-weight:700;color:var(--teal)}
+tr.today td:first-child{border-radius:10px 0 0 10px}tr.today td:last-child{border-radius:0 10px 10px 0}
+.map{margin-top:16px;border-radius:16px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.addr2{font-weight:700;margin:18px 0 16px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){td{padding:10px 6px}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap two">
+    <div class="box">
+      <span class="kick">Timings</span>
+      <h2>Clinic hours</h2>
+      <table><tbody id="hours">
+        <tr><td>Monday</td><td>10 am – 2 pm, 5 – 9 pm</td></tr>
+        <tr><td>Tuesday</td><td>10 am – 2 pm, 5 – 9 pm</td></tr>
+        <tr><td>Wednesday</td><td>10 am – 2 pm, 5 – 9 pm</td></tr>
+        <tr><td>Thursday</td><td>10 am – 2 pm, 5 – 9 pm</td></tr>
+        <tr><td>Friday</td><td>10 am – 12:30 pm, 5 – 9 pm</td></tr>
+        <tr><td>Saturday</td><td>10 am – 2 pm, 5 – 9 pm</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </tbody></table>
+    </div>
+    <div class="box">
+      <span class="kick">Location</span>
+      <h2>Find the clinic</h2>
+      <div class="map" aria-hidden="true">
+        <svg viewBox="0 0 520 220">
+          <rect width="520" height="220" fill="var(--pale)"/>
+          <g fill="var(--card)"><rect x="16" y="16" width="150" height="76" rx="8"/><rect x="196" y="16" width="128" height="76" rx="8"/><rect x="354" y="16" width="150" height="76" rx="8"/><rect x="16" y="132" width="150" height="72" rx="8"/><rect x="354" y="132" width="150" height="72" rx="8"/></g>
+          <rect x="196" y="132" width="128" height="72" rx="8" fill="var(--line)"/>
+          <path d="M0 112H520M181 0V220M339 0V220" stroke="var(--line)" stroke-width="14"/>
+          <path d="M260 92c-12-15-19-24-19-34a19 19 0 0138 0c0 10-7 19-19 34z" fill="var(--teal)"/>
+          <circle cx="260" cy="58" r="7" fill="#fff"/>
+        </svg>
+      </div>
+      <p class="addr2">Al-Barkat Plaza, Punjab Market, G-13/4, Islamabad</p>
+      <div class="links">
+        <a class="btn pri" href="https://www.google.com/maps/search/?api=1&amp;query=Ali+Dental+Care+G-13%2F4+Islamabad"><svg><use href="#i-pin"/></svg>Get directions</a>
+        <a class="btn out" href="tel:+923149812736"><svg><use href="#i-ph"/></svg>Call clinic</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--pale)}
+.faq .g2{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:48px;align-items:start}
+.qs{display:grid;gap:12px}
+.qs details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:0 22px}
+.qs summary{cursor:pointer;font:600 16px Montserrat,sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.qs summary::-webkit-details-marker{display:none}
+.qs summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--pale);color:var(--teal);display:grid;place-items:center;font-size:18px}
+.qs details[open] summary::after{content:"–";background:var(--teal);color:#fff}
+.qs p{margin:0 0 18px;color:var(--muted)}
+@media(max-width:860px){.faq .g2{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="band faq" id="faq">
+  <div class="wrap g2">
+    <div><span class="kick">FAQs</span><h2>Common <em class="s">questions</em></h2><p class="lead">Can't find your answer? Send the clinic a WhatsApp message.</p><div class="ctas"><a class="btn out" href="https://wa.me/923149812736"><svg><use href="#i-wa"/></svg>Ask on WhatsApp</a></div></div>
+    <div class="qs">
+      <details open><summary>How much is a consultation?</summary><p>The clinic's consultation fee will be listed here. Treatment costs are explained after your examination, before anything starts.</p></details>
+      <details><summary>Do I need an appointment?</summary><p>Booking ahead is best so you are seen on time. Pick a slot above, or call or WhatsApp the clinic.</p></details>
+      <details><summary>Does root canal treatment hurt?</summary><p>The tooth is numbed first, so most patients feel pressure rather than pain. It is usually far more comfortable than the toothache that brought them in.</p></details>
+      <details><summary>Do you treat children?</summary><p>Yes. Children are welcome from their first teeth, and visits are kept short and relaxed.</p></details>
+      <details><summary>Where is the clinic?</summary><p>Al-Barkat Plaza, Punjab Market, G-13/4, Islamabad. Tap "Get directions" to open it in Google Maps.</p></details>
+      <details><summary>How often should I have a check-up?</summary><p>Every six months suits most adults and children. Regular cleaning stops small problems from becoming bigger, costlier ones.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#041d24;color:#a9c3c5}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+footer h3{color:#fff;margin-bottom:12px;font-size:15px}
+footer p{margin:0;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;max-width:1180px;margin:40px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#7f9ea1}
+.fab{position:fixed;right:22px;bottom:22px;z-index:30;display:grid;gap:12px}
+.fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 12px 28px -8px rgba(0,0,0,.4)}
+.fab svg{width:26px;height:26px}
+.fab .c{background:#1d6fe0}.fab .w{background:var(--wa)}
+.mbar{display:none}
+@media(max-width:860px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){body{padding-bottom:76px}.fab{display:none}.mbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -10px 30px -20px rgba(0,0,0,.4)}.mbar .btn{min-height:48px;padding:0 8px;font-size:14px;gap:6px}}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t" fill="#fff"/></svg></span><span><b style="color:#fff">Ali Dental Care</b><small style="color:#7f9ea1">Dental clinic, G-13/4</small></span></a>
+      <p style="margin-top:16px;max-width:34ch">Gentle, modern dental treatment for children and adults in Islamabad.</p>
+    </div>
+    <div><h3>Treatments</h3><ul><li><a href="#services">Check-up and cleaning</a></li><li><a href="#services">Root canal treatment</a></li><li><a href="#services">Braces and aligners</a></li><li><a href="#services">Dental implants</a></li></ul></div>
+    <div><h3>Clinic</h3><ul><li><a href="#doctor">Our dentist</a></li><li><a href="#results">Results</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQs</a></li></ul></div>
+    <div><h3>Visit</h3><p>Al-Barkat Plaza, Punjab Market<br>G-13/4, Islamabad<br><a href="tel:+923149812736">+92 314 9812736</a><br>Mon–Sat, 10 am – 2 pm, 5 – 9 pm</p></div>
+  </div>
+  <div class="fb"><span>© <span id="yr">2026</span> Ali Dental Care. Information on this site does not replace a consultation with the dentist.</span><span>Website by Misbah Digital</span></div>
+</footer>
+<div class="fab"><a class="c" href="tel:+923149812736" aria-label="Call the clinic"><svg><use href="#i-ph"/></svg></a><a class="w" href="https://wa.me/923149812736" aria-label="WhatsApp the clinic"><svg><use href="#i-wa"/></svg></a></div>
+<div class="mbar">
+  <a class="btn pri" href="#book"><svg><use href="#i-cal"/></svg>Book</a>
+  <a class="btn wa" href="https://wa.me/923149812736"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="btn out" href="tel:+923149812736"><svg><use href="#i-ph"/></svg>Call</a>
+</div>
+
+<script>
+{
+  const WA = "923149812736", NAME = "Ali Dental Care";
+  const HOURS = {0:[],1:[[10,14],[17,21]],2:[[10,14],[17,21]],3:[[10,14],[17,21]],4:[[10,14],[17,21]],5:[[10,12.5],[17,21]],6:[[10,14],[17,21]]};
+  const SLOTS = {0:[],1:[10,11,12,13,17,18,19,20],2:[10,11,12,13,17,18,19,20],3:[10,11,12,13,17,18,19,20],4:[10,11,12,13,17,18,19,20],5:[10,11,17,18,19,20],6:[10,11,12,13,17,18,19,20]};
+  const DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  const SVC = [
+    ["Check-up and cleaning","Examination, scaling and polishing for healthy teeth and gums.",'<path d="M4 20l5-5"/><path d="M8.5 15.5l2-2"/>',"#0e8f8c,#075a63"],
+    ["Fillings","Tooth-coloured fillings that blend with your natural teeth.",'<circle cx="12" cy="8.5" r="1.8"/>',"#1b7fa6,#0c4a66"],
+    ["Root canal treatment","Relieves pain and saves an infected tooth.",'<path d="M10.3 11.5v4M13.7 11.5v4"/>',"#0a6f6d,#063f45"],
+    ["Extractions","Gentle removal, including wisdom teeth.",'<path d="M19 9V3M16.5 5.5L19 3l2.5 2.5"/>',"#2a8f7a,#0d5046"],
+    ["Braces and aligners","Straighter teeth for teenagers and adults.",'<path d="M5 9h14"/><rect x="10.5" y="7.6" width="3" height="2.8" rx=".5"/>',"#1b7fa6,#0c4a66"],
+    ["Dental implants","A permanent replacement for missing teeth.",'<path d="M10 17.5h4M10.5 19.5h3M11 21.5h2"/>',"#0a6f6d,#063f45"],
+    ["Teeth whitening","A brighter smile, safely, in the clinic.",'<path d="M20 4v3M18.5 5.5h3M4 3v2M3 4h2"/>',"#2a8f7a,#0d5046"],
+    ["Children's dentistry","Friendly check-ups and care for young patients.",'<path d="M10 10.5q2 1.6 4 0"/>',"#0e8f8c,#075a63"]
+  ];
+  const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const f = id => document.getElementById(id);
+
+  const hi = f("heroImg");
+  const dropImg = () => hi && hi.remove();
+  if (hi) { if (hi.complete && !hi.naturalWidth) dropImg(); else hi.addEventListener("error", dropImg); }
+
+  f("grid").innerHTML = SVC.map(([n,d,x,g]) => {
+    const [a,b] = g.split(",");
+    return '<div class="svc"><div class="sv" style="background:linear-gradient(135deg,' + a + ',' + b + ')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#t"/>' + x + '</svg></div><div class="svb"><h3>' + esc(n) + '</h3><p>' + esc(d) + '</p><a href="#book" data-s="' + esc(n) + '">Book this treatment<svg><use href="#i-arr"/></svg></a></div></div>';
+  }).join("");
+
+  const now = new Date(), d = now.getDay(), h = now.getHours() + now.getMinutes()/60;
+  f("yr").textContent = now.getFullYear();
+  const fmt = x => { const hr = Math.floor(x), m = Math.round((x-hr)*60); return (((hr+11)%12)+1) + ":" + String(m).padStart(2,"0") + " " + (hr >= 12 ? "pm" : "am"); };
+  const hl = x => (((x+11)%12)+1) + (x >= 12 ? " pm" : " am");
+  const rows = document.querySelectorAll("#hours tr"), ri = d === 0 ? 6 : d - 1;
+  if (rows[ri]) rows[ri].classList.add("today");
+  const sl = HOURS[d];
+  f("todayLbl").textContent = "Today, " + DAYS[d];
+  f("todayHrs").textContent = sl.length ? sl.map(([a,b]) => fmt(a) + " – " + fmt(b)).join(", ") : "Closed today";
+  const cur = sl.find(([a,b]) => h >= a && h < b), nx = sl.find(([a]) => h < a);
+  if (cur) { f("dot").classList.add("on"); f("stTxt").textContent = "Open now, until " + fmt(cur[1]); }
+  else if (nx) f("stTxt").textContent = "Closed now, opens at " + fmt(nx[0]);
+  else { let k = 1; while (k < 8 && !HOURS[(d+k)%7].length) k++; f("stTxt").textContent = "Closed now, opens " + (k === 1 ? "tomorrow" : DAYS[(d+k)%7]) + " at " + fmt(HOURS[(d+k)%7][0][0]); }
+
+  const rng = f("rng"), af = f("af"), ln = f("ln"), hd = f("hd");
+  const setCmp = v => { af.style.clipPath = "inset(0 0 0 " + v + "%)"; ln.style.left = v + "%"; hd.style.left = v + "%"; };
+  rng.addEventListener("input", () => setCmp(rng.value));
+  setCmp(50);
+
+  const state = { day: null, time: null };
+  const dayList = [];
+  for (let k = 0; dayList.length < 6 && k < 14; k++) {
+    const dt = new Date(now.getFullYear(), now.getMonth(), now.getDate() + k);
+    if (!SLOTS[dt.getDay()].length) continue;
+    const left = k === 0 ? SLOTS[dt.getDay()].filter(x => x > h) : SLOTS[dt.getDay()];
+    if (!left.length) continue;
+    dayList.push({ dt, k, slots: left });
+  }
+  const mon = dt => dt.toLocaleString("en-GB",{month:"short"});
+  const dayName = (o) => o.k === 0 ? "Today" : o.k === 1 ? "Tomorrow" : DAYS[o.dt.getDay()].slice(0,3);
+  f("days").innerHTML = dayList.map((o,i) => '<button type="button" data-i="' + i + '" aria-pressed="false"><small>' + dayName(o) + '</small><b>' + o.dt.getDate() + '</b><small>' + mon(o.dt) + '</small></button>').join("");
+  const renderTimes = () => {
+    const o = dayList[state.day];
+    f("times").innerHTML = o ? o.slots.map(x => '<button type="button" data-t="' + x + '" aria-pressed="' + (state.time === x) + '">' + hl(x) + '</button>').join("") : "";
+  };
+  f("days").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    state.day = +b.dataset.i; state.time = null;
+    f("days").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    renderTimes(); build(); f("err").textContent = "";
+  });
+  f("times").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    state.time = +b.dataset.t;
+    f("times").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    build(); f("err").textContent = "";
+  });
+  f("fSvc").innerHTML = SVC.map(s => "<option>" + esc(s[0]) + "</option>").join("") + "<option>Not sure, need advice</option>";
+
+  const btn = f("waBtn");
+  const build = () => {
+    const o = dayList[state.day];
+    const when = o ? DAYS[o.dt.getDay()] + " " + o.dt.getDate() + " " + mon(o.dt) + (state.time !== null ? ", " + hl(state.time) : "") : "-";
+    const msg = "Assalam o Alaikum, I would like to book an appointment at " + NAME + ".\n" +
+      "Name: " + (f("fName").value.trim() || "-") + "\nTreatment: " + f("fSvc").value + "\nPreferred: " + when;
+    btn.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+  };
+  f("grid").addEventListener("click", e => { const a = e.target.closest("a[data-s]"); if (a) { f("fSvc").value = a.dataset.s; build(); } });
+  f("bf").addEventListener("input", () => { build(); f("err").textContent = ""; });
+  f("bf").addEventListener("submit", e => e.preventDefault());
+  btn.addEventListener("click", e => {
+    const err = f("err");
+    if (state.day === null || state.time === null) { e.preventDefault(); err.textContent = "Please pick a day and a time."; }
+    else if (!f("fName").value.trim()) { e.preventDefault(); err.textContent = "Please enter your name."; f("fName").focus(); }
+    else if (!f("fOk").checked) { e.preventDefault(); err.textContent = "Please tick the box to agree to be contacted."; }
+  });
+  if (dayList.length) f("days").querySelector("button").click();
+  build();
+}
+</script>
+</body>
+</html>
